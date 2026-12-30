@@ -18,15 +18,13 @@ tp-conception = "tp_conception:main"
 requires = ["uv_build>=0.12.17,<0.13.0"]
 build-backend = "uv_build"
 
-[tool.uv.workspace]
-members = [
-    "tp_coo",
-]
 
 [dependency-groups]
 dev = [
+    "ipython>=9.19.1",
     "pre-commit>=4.6.2",
+    "prek>=0.6.2",
 ]
 
-[tool.ruff.lint.per-file-ignores]
-"*/migrations/*"=["ALL"]
+[tool.ruff]
+extend-exclude = ["migrations"]

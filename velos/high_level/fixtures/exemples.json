@@ -1,0 +1,169 @@
+[
+  {
+    "model": "high_level.machine",
+    "pk": 4,
+    "fields": {
+      "nom": "Poste à souder",
+      "prix": 5000,
+      "duree_de_vie": 10,
+      "cout_maintenance": 300,
+      "superficie": 6,
+      "lieu": 2
+    }
+  },
+  {
+    "model": "high_level.produit",
+    "pk": 1,
+    "fields": {
+      "nom": "Tube d'acier",
+      "prix_de_vente": 8,
+      "duree_de_vie": 20,
+      "nombre_par_palette": 200,
+      "operations": null
+    }
+  },
+  {
+    "model": "high_level.produit",
+    "pk": 2,
+    "fields": {
+      "nom": "Roue",
+      "prix_de_vente": 40,
+      "duree_de_vie": 5,
+      "nombre_par_palette": 50,
+      "operations": null
+    }
+  },
+  {
+    "model": "high_level.produit",
+    "pk": 3,
+    "fields": {
+      "nom": "Vélo de ville",
+      "prix_de_vente": 450,
+      "duree_de_vie": 10,
+      "nombre_par_palette": 4,
+      "operations": 1
+    }
+  },
+  {
+    "model": "high_level.quantiteproduit",
+    "pk": 1,
+    "fields": {
+      "nombre": 6,
+      "produit": 1
+    }
+  },
+  {
+    "model": "high_level.quantiteproduit",
+    "pk": 2,
+    "fields": {
+      "nombre": 2,
+      "produit": 2
+    }
+  },
+  {
+    "model": "high_level.quantiteproduit",
+    "pk": 3,
+    "fields": {
+      "nombre": 20,
+      "produit": 3
+    }
+  },
+  {
+    "model": "high_level.quantiteproduit",
+    "pk": 4,
+    "fields": {
+      "nombre": 1,
+      "produit": 3
+    }
+  },
+  {
+    "model": "high_level.operation",
+    "pk": 1,
+    "fields": {
+      "nom": "Soudure du cadre",
+      "operation_suivante": 2,
+      "cout": 30,
+      "machine": 4,
+      "quantite_produits": [
+        1
+      ],
+      "heures_de_travail": 2,
+      "consommation_electrique": 5
+    }
+  },
+  {
+    "model": "high_level.operation",
+    "pk": 2,
+    "fields": {
+      "nom": "Assemblage",
+      "operation_suivante": null,
+      "cout": 15,
+      "machine": null,
+      "quantite_produits": [
+        2
+      ],
+      "heures_de_travail": 1,
+      "consommation_electrique": 1
+    }
+  },
+  {
+    "model": "high_level.prixproduit",
+    "pk": 1,
+    "fields": {
+      "produit": 1,
+      "prix_achat": 4.5
+    }
+  },
+  {
+    "model": "high_level.prixproduit",
+    "pk": 2,
+    "fields": {
+      "produit": 2,
+      "prix_achat": 25
+    }
+  },
+  {
+    "model": "high_level.fournisseur",
+    "pk": 1,
+    "fields": {
+      "nom": "Fournisseur exemple",
+      "prix_produits": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "model": "high_level.stock",
+    "pk": 1,
+    "fields": {
+      "quantite_produits": [
+        3
+      ],
+      "palettes_max": 10,
+      "lieu": 3
+    }
+  },
+  {
+    "model": "high_level.pointdevente",
+    "pk": 1,
+    "fields": {
+      "nom": "Magasin Champs Elysées",
+      "lieu": 3,
+      "heures_de_travail": 35,
+      "stock": 1
+    }
+  },
+  {
+    "model": "high_level.facture",
+    "pk": 1,
+    "fields": {
+      "quantite_produits": [
+        4
+      ],
+      "reduction": 10,
+      "point_de_vente": 1,
+      "client": "Client exemple"
+    }
+  }
+]
